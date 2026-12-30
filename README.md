@@ -45,6 +45,29 @@
 - 程序未做代码签名，首次运行若出现 SmartScreen 提示，请选择 **“更多信息 → 仍要运行”**。
 - 播放器 Release 已附带 FFmpeg 原生运行库（LGPL-2.1-or-later）；版权字体、启动音效等不随包预置。
 - 部分工具在 Windows PE 下会自动降级 PowerShell 相关能力；PE 环境建议使用对应绿色包并以管理员身份运行。
+- 需要执行脚本的工具在 PE 中可使用共享的精简版 PowerShell 7 运行时 **pwsh-min**，详见下方“PE 环境依赖（pwsh-min）”小节。
+
+## PE 环境依赖（pwsh-min）
+
+`pwsh-min` 是**精简版 PowerShell 7 自包含运行时**（`pwsh.exe`，基于微软 PowerShell 7，MIT 许可，绿色免安装），仅在 **Windows PE 且系统没有 `powershell.exe` / `pwsh.exe`** 时，供需要调用脚本的工具使用。备份还原等纯 WMI 工具不依赖它：WMI 服务不可用时返回空列表并在界面降级提示。
+
+**自动查找顺序**：PE 下程序会依次检查下列位置，每个位置先找 `pwsh-min\pwsh.exe`，并兼容旧的 `pwsh\pwsh.exe` 布局以及“该目录本身就是 pwsh-min、`pwsh.exe` 直接在目录下”的情况：
+
+1. 程序所在目录；
+2. 程序目录下的 `config` 子目录；
+3. 程序目录的父目录；
+4. 程序所在盘根的 `PEtools`、`software` 文件夹；
+5. 系统盘根的 `PEtools`、`software` 文件夹。
+
+找不到 `pwsh-min` 时，会继续尝试系统 PowerShell（`WindowsPowerShell\v1.0\powershell.exe`）以及 PATH 中的 `pwsh`；仍不可用则由调用方降级为原生 WMI 或无操作，部分依赖脚本的功能在 PE 下不可用。
+
+**分发与放置方式**：
+
+- **套装版（推荐）**：套装根目录附带一份共享的 `pwsh-min`（解压后约 116 MB，PowerShell 7.6.x）。各工具位于套装子目录，通过“父目录”自动命中，无需每个工具重复携带。
+- **单独 zip / PE 单包**：各工具 Release zip 默认**不内置** `pwsh-min`，避免每个包重复约 116 MB。若需要在 PE 中解压即用，可把 `pwsh-min` 放到 exe 同级目录（或上述任一查找位置，推荐 exe 同级、盘根 `PEtools` 或 `software`）；使用发布脚本时也可加 `-IncludePwsh` 开关，把运行时复制到发布目录的 `pwsh-min\` 后再压缩成自包含包。
+- **运行时来源**：可从微软官方 PowerShell 7 发布页 <https://github.com/PowerShell/PowerShell/releases> 获取完整运行时；`pwsh-min` 为裁剪精简版，套装内已附带。也可用官方完整 `pwsh` 目录替代，按上述 `pwsh-min` 目录布局放置即可。
+
+> `pwsh-min` 是通用运行时依赖，不属于本集合的自研项目，因此未列入上方版本表，也不随每个 GitHub Release zip 重复上传。
 
 ## 截图预览
 

@@ -29,7 +29,7 @@
 | **[Avalonia-PeInstaller](https://github.com/RiceFlyme-Avalonia/Avalonia-PeInstaller)** PE 硬盘安装工具 | wim/sdi 与附加文件部署、BCD 引导写入、PE ISO 引导菜单扫描、安装台账与一键完整卸载 | v1.0.0 | [Releases](https://github.com/RiceFlyme-Avalonia/Avalonia-PeInstaller/releases/latest) |
 | **[Avalonia-BackupRestore](https://github.com/RiceFlyme-Avalonia/Avalonia-BackupRestore)** 备份还原 | 磁盘/分区镜像备份与还原、镜像校验与信息查看，原生 WMI 枚举，兼容 Windows PE | v1.0.0 | [Releases](https://github.com/RiceFlyme-Avalonia/Avalonia-BackupRestore/releases/latest) |
 | **[Avalonia-OfficeInstaller](https://github.com/RiceFlyme-Avalonia/Avalonia-OfficeInstaller)** Office 在线安装 | 基于微软 ODT 部署 Office / Visio，组件、位宽、语言、快捷方式与激活模式可选 | v1.0.2 | [Releases](https://github.com/RiceFlyme-Avalonia/Avalonia-OfficeInstaller/releases/latest) |
-| **[pwsh-min](https://github.com/PowerShell/PowerShell)** PowerShell 7 精简运行时（PE 依赖·第三方） | 基于微软 PowerShell 7.6.6 裁剪的绿色自包含运行时（约 116 MB，MIT），仅在 Windows PE 无 powershell/pwsh 时供需要脚本的工具调用；套装根目录已共享附带，也可用官方完整 pwsh 替代 | 7.6.6 | [官方下载](https://github.com/PowerShell/PowerShell/releases) |
+| **[pwsh-min](https://github.com/RiceFlyme-Avalonia/pwsh-min)** pwsh 极简版 · PowerShell 7.6.6 绿色运行时（PE 依赖） | 基于微软 PowerShell 7.6.6 的免安装便携版（解压约 116 MB，MIT），PE 无系统 PowerShell 时供脚本类工具调用；解压即用，可放 exe 同级 / 套装根 / PEtools，也可用官方完整版替代 | v7.6.6 | [Releases](https://github.com/RiceFlyme-Avalonia/pwsh-min/releases/latest) |
 
 ## 软件安装
 
@@ -66,9 +66,9 @@
 
 - **套装版（推荐）**：套装根目录附带一份共享的 `pwsh-min`（解压后约 116 MB，PowerShell 7.6.6）。各工具位于套装子目录，通过“父目录”自动命中，无需每个工具重复携带。
 - **单独 zip / PE 单包**：各工具 Release zip 默认**不内置** `pwsh-min`，避免每个包重复约 116 MB。若需要在 PE 中解压即用，可把 `pwsh-min` 放到 exe 同级目录（或上述任一查找位置，推荐 exe 同级、盘根 `PEtools` 或 `software`）；使用发布脚本时也可加 `-IncludePwsh` 开关，把运行时复制到发布目录的 `pwsh-min\` 后再压缩成自包含包。
-- **运行时来源**：可从微软官方 PowerShell 7 发布页 <https://github.com/PowerShell/PowerShell/releases> 获取完整运行时；`pwsh-min` 为裁剪精简版，套装内已附带。也可用官方完整 `pwsh` 目录替代，按上述 `pwsh-min` 目录布局放置即可。
+- **运行时来源**：极简版 `pwsh-min` 可从 [pwsh-min 仓库 Releases](https://github.com/RiceFlyme-Avalonia/pwsh-min/releases/latest) 下载（`pwsh-min-7.6.6-win-x64.zip`，解压得到 `pwsh-min` 文件夹），套装内也已附带；也可从微软官方 PowerShell 7 发布页 <https://github.com/PowerShell/PowerShell/releases> 获取完整运行时替代，按上述 `pwsh-min` 目录布局放置即可。
 
-> `pwsh-min` 是通用运行时依赖，不属于本集合的自研项目，已列入上方“系统部署与维护”表（第三方运行时，项目与下载均指向微软官方 PowerShell）；精简版约 116 MB，随套装根目录共享分发，不随每个 GitHub Release zip 重复上传；需要 PE 单包内置时可用发布脚本 -IncludePwsh。
+> `pwsh-min` 是通用运行时依赖（基于微软 PowerShell 7.6.6，MIT），已在上方“系统部署与维护”表列出，项目页与下载见 [RiceFlyme-Avalonia/pwsh-min](https://github.com/RiceFlyme-Avalonia/pwsh-min)；极简版约 116 MB，随套装根目录共享分发，不随每个工具 Release zip 重复上传，需要 PE 单包内置时可用发布脚本 -IncludePwsh。
 
 ## 截图预览
 

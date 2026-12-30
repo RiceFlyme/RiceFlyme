@@ -19,6 +19,7 @@
 | **[Avalonia-Toolbox](https://github.com/RiceFlyme-Avalonia/Avalonia-Toolbox)** 多功能软件工具箱 | 软件分类启动、网站导航、文档/工具快捷方式、系统命令、Steam 游戏图标解析、多皮肤与窗口个性化 | v1.0.16 | [Releases](https://github.com/RiceFlyme-Avalonia/Avalonia-Toolbox/releases/latest) |
 | **[Avalonia-Player](https://github.com/RiceFlyme-Avalonia/Avalonia-Player)** 媒体播放器 | FFmpeg 解码，在线搜索 / 本地歌曲 / 播放页三种模式，支持 ape/flac/mp3，歌词写真、下载、多皮肤与欢迎窗口 | v1.0.15 | [Releases](https://github.com/RiceFlyme-Avalonia/Avalonia-Player/releases/latest) |
 | **[Avalonia-Todo](https://github.com/RiceFlyme-Avalonia/Avalonia-Todo)** 待办事项 | 任务勾选、顺序执行、命令构建器，复刻 AutoIt 版三大类功能与多页表单，JSON 持久化 | v1.0.0 | [Releases](https://github.com/RiceFlyme-Avalonia/Avalonia-Todo/releases/latest) |
+| **[Avalonia-MihoyoCacheExtractor](https://github.com/RiceFlyme-Avalonia/Avalonia-MihoyoCacheExtractor)** 米哈游启动器视频/图片提取 | 扫描米哈游启动器缓存提取 webm 视频与 webp 图片，支持在线下载、下载失败分片拼接兜底、链接复制与批量导出 | v2.0.0 | [Releases](https://github.com/RiceFlyme-Avalonia/Avalonia-MihoyoCacheExtractor/releases/latest) |
 
 ## 系统部署与维护
 
@@ -27,7 +28,7 @@
 | **[Avalonia-UupDist](https://github.com/RiceFlyme-Avalonia/Avalonia-UupDist)** UUP 系统分发工具 | 在线 UUP 查询下载 / ISO 转换、成品 ISO 直接精简、驱动集成、无人值守定制、组件精简与系统优化 | v1.0.37 | [Releases](https://github.com/RiceFlyme-Avalonia/Avalonia-UupDist/releases/latest) |
 | **[Avalonia-PeInstaller](https://github.com/RiceFlyme-Avalonia/Avalonia-PeInstaller)** PE 硬盘安装工具 | wim/sdi 与附加文件部署、BCD 引导写入、PE ISO 引导菜单扫描、安装台账与一键完整卸载 | v1.0.0 | [Releases](https://github.com/RiceFlyme-Avalonia/Avalonia-PeInstaller/releases/latest) |
 | **[Avalonia-BackupRestore](https://github.com/RiceFlyme-Avalonia/Avalonia-BackupRestore)** 备份还原 | 磁盘/分区镜像备份与还原、镜像校验与信息查看，原生 WMI 枚举，兼容 Windows PE | v1.0.0 | [Releases](https://github.com/RiceFlyme-Avalonia/Avalonia-BackupRestore/releases/latest) |
-| **[Avalonia-OfficeInstaller](https://github.com/RiceFlyme-Avalonia/Avalonia-OfficeInstaller)** Office 在线安装 | 基于微软 ODT 部署 Office / Visio，组件、位宽、语言、快捷方式与激活模式可选 | v1.0.0 | [Releases](https://github.com/RiceFlyme-Avalonia/Avalonia-OfficeInstaller/releases/latest) |
+| **[Avalonia-OfficeInstaller](https://github.com/RiceFlyme-Avalonia/Avalonia-OfficeInstaller)** Office 在线安装 | 基于微软 ODT 部署 Office / Visio，组件、位宽、语言、快捷方式与激活模式可选 | v1.0.2 | [Releases](https://github.com/RiceFlyme-Avalonia/Avalonia-OfficeInstaller/releases/latest) |
 
 ## 软件安装
 

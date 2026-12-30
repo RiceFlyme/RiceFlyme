@@ -29,7 +29,7 @@
 | **[Avalonia-PeInstaller](https://github.com/RiceFlyme-Avalonia/Avalonia-PeInstaller)** PE 硬盘安装工具 | wim/sdi 与附加文件部署、BCD 引导写入、PE ISO 引导菜单扫描、安装台账与一键完整卸载 | v1.0.0 | [Releases](https://github.com/RiceFlyme-Avalonia/Avalonia-PeInstaller/releases/latest) |
 | **[Avalonia-BackupRestore](https://github.com/RiceFlyme-Avalonia/Avalonia-BackupRestore)** 备份还原 | 磁盘/分区镜像备份与还原、镜像校验与信息查看，原生 WMI 枚举，兼容 Windows PE | v1.0.0 | [Releases](https://github.com/RiceFlyme-Avalonia/Avalonia-BackupRestore/releases/latest) |
 | **[Avalonia-OfficeInstaller](https://github.com/RiceFlyme-Avalonia/Avalonia-OfficeInstaller)** Office 在线安装 | 基于微软 ODT 部署 Office / Visio，组件、位宽、语言、快捷方式与激活模式可选 | v1.0.2 | [Releases](https://github.com/RiceFlyme-Avalonia/Avalonia-OfficeInstaller/releases/latest) |
-| **[pwsh-min](https://github.com/RiceFlyme-Avalonia/pwsh-min)** pwsh 极简版 · PowerShell 7.6.6 绿色运行时（PE 依赖） | 基于微软 PowerShell 7.6.6 的免安装便携版（解压约 116 MB，MIT），PE 无系统 PowerShell 时供脚本类工具调用；解压即用，可放 exe 同级 / 套装根 / PEtools，也可用官方完整版替代 | v7.6.6 | [Releases](https://github.com/RiceFlyme-Avalonia/pwsh-min/releases/latest) |
+| **[pwsh-min](https://github.com/RiceFlyme-Avalonia/pwsh-min)** pwsh 极简版 · PE 环境依赖 | 基于微软 PowerShell 7.6.6 的免安装便携版（解压约 116 MB，MIT），PE 无系统 PowerShell 时供脚本类工具调用；解压即用，使用说明请翻阅下文 | v7.6.6 | [Releases](https://github.com/RiceFlyme-Avalonia/pwsh-min/releases/latest) |
 
 ## 软件安装
 

@@ -16,10 +16,10 @@
 
 | 项目 | 简介 | 版本 | 下载 |
 |---|---|---|---|
-| **[Avalonia-Toolbox](https://github.com/RiceFlyme-Avalonia/Avalonia-Toolbox)** 多功能软件工具箱 | 软件分类启动、网站导航、文档/工具快捷方式、系统命令、Steam 游戏图标解析、多皮肤与窗口个性化 | v1.0.16 | [Releases](https://github.com/RiceFlyme-Avalonia/Avalonia-Toolbox/releases/latest) |
-| **[Avalonia-Player](https://github.com/RiceFlyme-Avalonia/Avalonia-Player)** 媒体播放器 | FFmpeg 解码，在线搜索 / 本地歌曲 / 播放页三种模式，支持 ape/flac/mp3，歌词写真、下载、多皮肤与欢迎窗口 | v1.0.15 | [Releases](https://github.com/RiceFlyme-Avalonia/Avalonia-Player/releases/latest) |
+| **[Avalonia-Toolbox](https://github.com/RiceFlyme-Avalonia/Avalonia-Toolbox)** 多功能软件工具箱 | 软件分类启动、网站导航、文档/工具快捷方式、系统命令、Steam 游戏图标解析、多皮肤与窗口个性化 | v1.1.3 | [Releases](https://github.com/RiceFlyme-Avalonia/Avalonia-Toolbox/releases/latest) |
+| **[Avalonia-Player](https://github.com/RiceFlyme-Avalonia/Avalonia-Player)** 媒体播放器 | FFmpeg 解码，在线搜索 / 本地歌曲 / 播放页三种模式，支持 ape/flac/mp3，歌词写真、下载、多皮肤与欢迎窗口 | v1.2.0 | [Releases](https://github.com/RiceFlyme-Avalonia/Avalonia-Player/releases/latest) |
 | **[Avalonia-Todo](https://github.com/RiceFlyme-Avalonia/Avalonia-Todo)** 待办事项 | 任务勾选、顺序执行、命令构建器，复刻 AutoIt 版三大类功能与多页表单，JSON 持久化 | v1.0.0 | [Releases](https://github.com/RiceFlyme-Avalonia/Avalonia-Todo/releases/latest) |
-| **[Avalonia-MihoyoCacheExtractor](https://github.com/RiceFlyme-Avalonia/Avalonia-MihoyoCacheExtractor)** 米哈游启动器视频/图片提取 | 扫描米哈游启动器缓存提取 webm 视频与 webp 图片，支持在线下载、下载失败分片拼接兜底、链接复制与批量导出 | v2.0.0 | [Releases](https://github.com/RiceFlyme-Avalonia/Avalonia-MihoyoCacheExtractor/releases/latest) |
+| **[Avalonia-MihoyoCacheExtractor](https://github.com/RiceFlyme-Avalonia/Avalonia-MihoyoCacheExtractor)** 米游启动视图提取 | 扫描米哈游启动器缓存提取 webm 视频与 webp 图片，支持在线下载、下载失败分片拼接兜底、链接复制与批量导出 | v2.0.1 | [Releases](https://github.com/RiceFlyme-Avalonia/Avalonia-MihoyoCacheExtractor/releases/latest) |
 
 ## 系统部署与维护
 
@@ -89,7 +89,7 @@
     <td align="center" width="190"><a href="https://github.com/RiceFlyme-Avalonia/Avalonia-OfflineAppInstaller"><img src="https://raw.githubusercontent.com/RiceFlyme-Avalonia/Avalonia-OfflineAppInstaller/main/docs/screenshots/01-main.png" width="180" alt="软件离线安装"/></a><br/><sub><a href="https://github.com/RiceFlyme-Avalonia/Avalonia-OfflineAppInstaller"><b>软件离线安装</b></a></sub></td>
   </tr>
   <tr>
-    <td align="center" width="190"><a href="https://github.com/RiceFlyme-Avalonia/Avalonia-MihoyoCacheExtractor"><img src="https://raw.githubusercontent.com/RiceFlyme-Avalonia/Avalonia-MihoyoCacheExtractor/main/docs/screenshots/01-main.png" width="180" alt="米哈游启动器视频/图片提取"/></a><br/><sub><a href="https://github.com/RiceFlyme-Avalonia/Avalonia-MihoyoCacheExtractor"><b>米哈游启动器视频/图片提取</b></a></sub></td>
+    <td align="center" width="190"><a href="https://github.com/RiceFlyme-Avalonia/Avalonia-MihoyoCacheExtractor"><img src="https://raw.githubusercontent.com/RiceFlyme-Avalonia/Avalonia-MihoyoCacheExtractor/main/docs/screenshots/01-main.png" width="180" alt="米游启动视图提取"/></a><br/><sub><a href="https://github.com/RiceFlyme-Avalonia/Avalonia-MihoyoCacheExtractor"><b>米游启动视图提取</b></a></sub></td>
   </tr>
 </table>
 
